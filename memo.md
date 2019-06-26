@@ -16,3 +16,8 @@ rails db:migrate
 `Module::Model`がダメなのかと思ったら、ちゃんとみつかった。
 
 engineとの組み合わせなのかな…。
+
+```
+```
+
+engine内のものがみつからない
