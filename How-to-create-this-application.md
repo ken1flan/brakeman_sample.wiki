@@ -1,4 +1,4 @@
-うちの会社で brakeman の unscoped find で見つからない脆弱性があったので、再現できるか試してる。
+# How to create this application
 
 ```
 $ rails new brakeman_sample
