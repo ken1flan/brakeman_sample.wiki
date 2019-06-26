@@ -1,6 +1,5 @@
-# How to create this application
 
-```
+```bash
 $ rails new brakeman_sample
 $ cd brakeman_sample
 $ rails db:create
